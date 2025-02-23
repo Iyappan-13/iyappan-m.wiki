@@ -11,6 +11,17 @@
 # 3.create hitup account:
 
 
+![image](https://github.com/user-attachments/assets/a66124de-b627-4266-b060-8b965a425595)
+
+# 4. DockerHub Account
+
+![image](https://github.com/user-attachments/assets/0f459918-5913-403e-83ef-3efa617c36d7)
+
+# 5.Gitint
+
+![image](https://github.com/user-attachments/assets/3493399e-629d-455c-a955-d8f776f1c101)
+
+
 
 
 
