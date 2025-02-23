@@ -17,10 +17,15 @@
 
 ![image](https://github.com/user-attachments/assets/0f459918-5913-403e-83ef-3efa617c36d7)
 
+
+
 # 5.Gitint
 
 ![image](https://github.com/user-attachments/assets/3493399e-629d-455c-a955-d8f776f1c101)
 
+# 6.Git Origin:
+
+![Screenshot 2025-02-23 153852](https://github.com/user-attachments/assets/1d0873d9-05b9-43ca-b424-225ad36dbbb6)
 
 
 
