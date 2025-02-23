@@ -6,7 +6,7 @@
 # 2.Docker installation:
 
 
-![Screenshot 2025-02-23 123759](https://github.com/user-attachments/assets/994277a7-a33a-4942-b395-cee91ff87593)
+![image](https://github.com/user-attachments/assets/053d24ab-3b44-45f0-a5e2-2b521fb46aba)
 
 # 3.create hitup account:
 
