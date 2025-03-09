@@ -50,5 +50,15 @@ docker/getting-started
 # -p 31:80
 ![image](https://github.com/user-attachments/assets/4f314973-cefe-4ea1-8ec1-a20650b05411)
 
+# localhost:31
+![image](https://github.com/user-attachments/assets/b1ec8459-fcf8-447e-b4e4-4311f8d5387d)
+
+# docker login
+![image](https://github.com/user-attachments/assets/69c7a80d-534a-44ea-966b-1509f6c4aaab)
+
+# docker logout
+![image](https://github.com/user-attachments/assets/aab4d4af-9a23-44a0-9a0a-ce5958d082f0)
+
+
 
 
